@@ -8,6 +8,7 @@ import rbxNativePreviewImg from './images/rbx-native.png';
 import vcwlPreviewImg from './images/vcwl.png';
 import openArenaPreviewImg from './images/openarena.png';
 import almanachPreviewImg from './images/almanach.png';
+import prismPreviewImg from './images/prism.png';
 
 /**
  * A single project entry displayed in the Projects explorer.
@@ -151,5 +152,14 @@ export const PROJECTS: Project[] = [
         thumbnail: almanachPreviewImg.src,
         appUrl: 'https://almanach.chteau.bzh/',
         githubUrl: 'https://github.com/chteau/almanach',
+    },
+    {
+        id: 'prism',
+        title: 'Prism',
+        description: "A liquid glass desktop for Linux that replaces GNOME: a notch, a taskbar, widgets, a launcher, a file manager, lock and login screens, and over 200 matching app icons. Runs on niri and Quickshell. Made for me; is it slop? Yes.",
+        tags: ['Linux', 'Desktop', 'QML', 'Quickshell', 'niri'],
+        thumbnail: prismPreviewImg.src,
+        appUrl: 'https://prism.chteau.bzh/',
+        githubUrl: 'https://github.com/chteau/prism-shell',
     }
 ];
